@@ -16,6 +16,20 @@ I build security research, reference designs, and tools that connect technical c
 
 **The question behind the work:** what can this system reach and do, who owns that authority, and what evidence shows the control works?
 
+
+## Free assessments for business leaders
+
+Choose one priority and receive a focused gap review with an inventory or evidence register, prioritized actions and a roadmap. Scope and availability are confirmed before kickoff; no assessment fee or obligation to buy further work.
+
+| Business priority | Free starting point |
+| --- | --- |
+| Post-quantum readiness | [Free PQC Readiness Assessment & Migration Plan](https://cybersmeashish.github.io/assessments/pqc-readiness/) |
+| DPDP compliance readiness | [Free DPDP Act Compliance Assessment](https://cybersmeashish.github.io/assessments/dpdp-compliance/) |
+| AWS cloud security | [Free Cloud Security Review](https://cybersmeashish.github.io/assessments/cloud-security/) |
+| AI and agent security | [Free AI Security Review](https://cybersmeashish.github.io/assessments/ai-security/) |
+
+Each page explains what you receive, the free scope, proposed timing, preparation and how to request a review. DPDP is a compliance-readiness assessment, with legal applicability confirmed for the entity. [Explore all four offers](https://cybersmeashish.github.io/#free-assessments).
+
 ## Capability work directory
 
 [Ashish work directory](https://github.com/cybersmeashish/Ashish-work-directory) organizes 33 capability workspaces across endpoint/workload, network/access, identity, data, security operations, application/exposure risk and emerging areas. Each folder is initialized for future work; this directory is navigation and a contribution plan, not evidence of completed delivery across all capabilities.
