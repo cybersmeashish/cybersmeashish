@@ -17,6 +17,12 @@ I build security research, reference designs, and tools that connect technical c
 **The question behind the work:** what can this system reach and do, who owns that authority, and what evidence shows the control works?
 
 
+## Work, AI security research and industry leadership
+
+**Industry Principal, Cybersecurity at AWS · AI security researcher**
+
+My selected work connects **security for AI**, **AI for security operations**, enterprise architecture and industry-level security decisions. Explore the [work and research portfolio](https://cybersmeashish.github.io/work/), [professional work brief](docs/work-and-research.md) and [role/evidence map](docs/role-evidence.md). For employment history and career conversations, [connect on LinkedIn](https://www.linkedin.com/in/architect-ashish/).
+
 ## Free assessments for business leaders
 
 Choose one priority and receive a focused gap review with an inventory or evidence register, prioritized actions and a roadmap. Scope and availability are confirmed before kickoff; no assessment fee or obligation to buy further work.
